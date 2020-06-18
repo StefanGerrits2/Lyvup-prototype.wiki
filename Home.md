@@ -1,1 +1,1 @@
-Welcome to the Lyvup-prototype wiki!
+Welkom op onze Lyvup-prototype wiki!
